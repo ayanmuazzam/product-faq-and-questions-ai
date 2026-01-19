@@ -1,0 +1,13 @@
+.field-wrapper-checkbox{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.field-wrapper-checkbox p{
+    margin: 0px !important;
+}
+
+.field-wrapper-color input{
+    cursor: pointer !important;
+}

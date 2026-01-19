@@ -1,0 +1,13 @@
+{
+    "label": {
+        "en": "Product FAQ"
+    },
+    "version": "1.0.0",
+    "author": "EXT",
+    "copyright": "(c) by EXT",
+    "license": "proprietary",
+    "namespace": "EXT_PFAQ",
+    "description": {
+        "en": "Plugin for FAQ of products" 
+    }
+}

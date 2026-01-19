@@ -1,0 +1,493 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Product FAQs and Questions\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-27 06:25+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.7; wp-6.7.2\n"
+"X-Domain: product-faqs-and-questions"
+
+#: view/frontend/templates/product-faqs-and-questions.php:66
+msgid "ADD ANSWER"
+msgstr ""
+
+#: Core/Resource.php:219 App/PostTypes/FAQPostType.php:88
+msgctxt "add new on admin bar"
+msgid "Product Faq"
+msgstr ""
+
+#: Core/Resource.php:220 Core/Resource.php:221 App/PostTypes/FAQPostType.php:89
+#: App/PostTypes/FAQPostType.php:90
+msgid "Add New Product Faq"
+msgstr ""
+
+#: view/frontend/templates/question-form.php:36
+msgid "ADD QUESTION"
+msgstr ""
+
+#: Core/Resource.php:218 App/PostTypes/FAQPostType.php:87
+msgctxt "admin menu"
+msgid "Product Faqs"
+msgstr ""
+
+#: Core/Resource.php:225 App/PostTypes/FAQPostType.php:94
+msgid "All Product Faqs"
+msgstr ""
+
+#: view/frontend/templates/display-user-answers.php:5
+msgid "All Your Answers Listed Below"
+msgstr ""
+
+#: view/frontend/templates/display-user-questions.php:3
+msgid "All Your Questions Listed Below"
+msgstr ""
+
+#: App/Defaults.php:86
+msgid "Allow comments"
+msgstr ""
+
+#: view/frontend/templates/display-user-questions.php:10
+msgid "Answers"
+msgstr ""
+
+#: view/frontend/templates/question-form.php:5
+msgid "ASK A Question"
+msgstr ""
+
+#: App/Defaults.php:92
+msgid "Button Text"
+msgstr ""
+
+#: App/Defaults.php:106 App/Defaults.php:107
+msgid "Buttons Color"
+msgstr ""
+
+#: App/Defaults.php:113 App/Defaults.php:114
+msgid "Buttons Text Color"
+msgstr ""
+
+#: view/frontend/templates/product-faqs-and-questions.php:47
+msgid "By:"
+msgstr ""
+
+#: App/Defaults.php:129
+msgid "Client Email Subject"
+msgstr ""
+
+#: view/frontend/templates/product-faqs-and-questions.php:56
+msgid "Comment by:"
+msgstr ""
+
+#: App/Defaults.php:85
+msgid "Comment Open/Closed"
+msgstr ""
+
+#: App/Defaults.php:71
+msgid "Comments Approved/Unapproved"
+msgstr ""
+
+#: App/Defaults.php:72
+msgid "Comments Approved/Unapproved Default is Approved"
+msgstr ""
+
+#: App/Defaults.php:137
+msgid "Content For Email When a Question is Submitted"
+msgstr ""
+
+#: view/frontend/templates/display-user-comments-modal.php:15
+msgid "Currently This Question have no Comments"
+msgstr ""
+
+#: App/PostTypes/FAQPostType.php:141
+msgid "Customer Email"
+msgstr ""
+
+#: App/PostTypes/FAQPostType.php:133
+msgid "Customer Name"
+msgstr ""
+
+#: view/frontend/templates/product-faqs-and-questions.php:11
+msgid "Date High to Low"
+msgstr ""
+
+#: view/frontend/templates/product-faqs-and-questions.php:13
+msgid "Date Low to High"
+msgstr ""
+
+#: view/frontend/templates/display-user-questions.php:2
+#: view/frontend/templates/display-user-answers.php:3
+msgid "Dear "
+msgstr ""
+
+#: Core/Resource.php:223 App/PostTypes/FAQPostType.php:92
+msgid "Edit Product Faq"
+msgstr ""
+
+#: App/Defaults.php:136
+msgid "Email Content"
+msgstr ""
+
+#: App/Defaults.php:146
+msgid "Enable Google Captcha for Question Submission"
+msgstr ""
+
+#: App/Defaults.php:139
+msgid ""
+"Enter the content of the email notification sent to clients. You can use "
+"placeholders like {question} to dynamically insert the question text."
+msgstr ""
+
+#: App/Defaults.php:132
+msgid ""
+"Enter the subject line for the email notification sent to clients when a new "
+"question is submitted."
+msgstr ""
+
+#: App/Defaults.php:162
+msgid ""
+"Enter your Google reCAPTCHA secret key here. This key is used for "
+"communication between your site and Google reCAPTCHA."
+msgstr ""
+
+#: App/Defaults.php:155
+msgid ""
+"Enter your Google reCAPTCHA site key here. You can obtain this key from the "
+"Google reCAPTCHA admin console."
+msgstr ""
+
+#. Author of the plugin
+msgid "Extendons"
+msgstr ""
+
+#: App/Defaults.php:123
+msgid "For Client Notificaiton about Question. Default is Disabled"
+msgstr ""
+
+#: App/Defaults.php:43
+msgid "Frontend Question Open"
+msgstr ""
+
+#: App/Defaults.php:145
+msgid "Google Captcha"
+msgstr ""
+
+#: App/Defaults.php:159 App/Defaults.php:160
+msgid "Google Captcha Secret Key"
+msgstr ""
+
+#: App/Defaults.php:152 App/Defaults.php:153
+msgid "Google Captcha Site Key"
+msgstr ""
+
+#: App/Defaults.php:99
+msgid "Have A Question"
+msgstr ""
+
+#: App/Defaults.php:65
+msgid ""
+"How many Answers you want to display in My Account. Default listing is 10"
+msgstr ""
+
+#: App/Defaults.php:58
+msgid ""
+"How many Questions you want to display in My Account. Default listing is 10"
+msgstr ""
+
+#: App/Defaults.php:125
+msgid ""
+"If enabled, clients will receive an email notification when a new question "
+"is submitted."
+msgstr ""
+
+#: App/Defaults.php:74
+msgid ""
+"If enabled, comments on FAQ questions will require admin approval before "
+"being published. Default is auto-approved."
+msgstr ""
+
+#: App/Defaults.php:148
+msgid ""
+"If enabled, Google reCAPTCHA will be added to the question submission form "
+"to prevent spam."
+msgstr ""
+
+#: App/Defaults.php:39
+msgid ""
+"If enabled, new questions will be set to \"Pending\" status and will require "
+"admin approval before being published."
+msgstr ""
+
+#: App/Defaults.php:100
+msgid ""
+"If enabled, the \"Have A Question\" button will be displayed under the "
+"product price."
+msgstr ""
+
+#: App/Defaults.php:102
+msgid ""
+"If enabled, the \"Have A Question\" button will be displayed under the "
+"product price. If disabled, it will be hidden."
+msgstr ""
+
+#: App/Defaults.php:88
+msgid ""
+"If enabled, users will be able to comment on FAQ questions. If disabled, "
+"comments will be closed."
+msgstr ""
+
+#: App/Defaults.php:51 App/Defaults.php:53
+msgid ""
+"If enabled, users will be able to like or dislike questions and answers."
+msgstr ""
+
+#: App/Defaults.php:44
+msgid "If enabled, users will be able to submit questions from the frontend."
+msgstr ""
+
+#: App/Defaults.php:46
+msgid ""
+"If enabled, users will be able to submit questions from the frontend. If "
+"disabled, the question submission form will be hidden."
+msgstr ""
+
+#: App/Defaults.php:50
+msgid "Likes/Dislikes"
+msgstr ""
+
+#: view/frontend/templates/product-faqs-and-questions.php:71
+msgid "Login to add your answer"
+msgstr ""
+
+#: view/frontend/templates/product-faqs-and-questions.php:8
+msgid "Most Recent"
+msgstr ""
+
+#: App/Defaults.php:64
+msgid "My Account Answer Section Setting"
+msgstr ""
+
+#: App/Defaults.php:57
+msgid "My Account Question Section Setting"
+msgstr ""
+
+#: App/Defaults.php:79
+msgid "My Account Tab Title"
+msgstr ""
+
+#: view/frontend/templates/display-user-answers.php:12
+msgid "My Answers"
+msgstr ""
+
+#: view/frontend/templates/display-user-questions.php:9
+msgid "My Questions"
+msgstr ""
+
+#: Core/Resource.php:222 App/PostTypes/FAQPostType.php:91
+msgid "New Product Faq"
+msgstr ""
+
+#: Core/Resource.php:229 App/PostTypes/FAQPostType.php:98
+msgid "No Product Faqs found in Trash."
+msgstr ""
+
+#: Core/Resource.php:228 App/PostTypes/FAQPostType.php:97
+msgid "No Product Faqs found."
+msgstr ""
+
+#: App/Defaults.php:130
+msgid "Notification Email Subject"
+msgstr ""
+
+#: App/Defaults.php:122
+msgid "Notification for Client"
+msgstr ""
+
+#: Core/Resource.php:227 App/PostTypes/FAQPostType.php:96
+msgid "Parent Product Faqs:"
+msgstr ""
+
+#: Core/Resource.php:216 App/PostTypes/FAQPostType.php:85
+msgctxt "post type general name"
+msgid "Product Faqs"
+msgstr ""
+
+#: Core/Resource.php:217 App/PostTypes/FAQPostType.php:86
+msgctxt "post type singular name"
+msgid "Product Faq"
+msgstr ""
+
+#: view/frontend/templates/question-form.php:25
+msgid "Private Question...?"
+msgstr ""
+
+#: view/frontend/templates/display-user-questions.php:8
+#: view/frontend/templates/display-user-answers.php:10
+msgid "Product"
+msgstr ""
+
+#. Name of the plugin
+msgid "Product FAQs and Questions"
+msgstr ""
+
+#: App/Backend/SettingsTab.php:427
+msgid "Product Question"
+msgstr ""
+
+#: App/PostTypes/FAQPostType.php:46
+msgid "Publish Date"
+msgstr ""
+
+#: App/PostTypes/FAQPostType.php:41
+#: view/frontend/templates/display-user-answers.php:11
+msgid "Question"
+msgstr ""
+
+#: view/frontend/templates/product-faqs-and-questions.php:9
+msgid "Question A to Z"
+msgstr ""
+
+#: view/frontend/templates/question-form.php:11
+msgid "Question Added Successfully"
+msgstr ""
+
+#: App/Defaults.php:36
+msgid "Question Publish/Pending"
+msgstr ""
+
+#: App/PostTypes/FAQPostType.php:149
+msgid "Question Type"
+msgstr ""
+
+#: view/frontend/templates/product-faqs-and-questions.php:10
+msgid "Question Z to A"
+msgstr ""
+
+#: view/frontend/templates/question-form.php:33
+msgid "Robot verification failed, please try again."
+msgstr ""
+
+#: Core/Resource.php:226 App/PostTypes/FAQPostType.php:95
+msgid "Search Product Faqs"
+msgstr ""
+
+#: App/PostTypes/FAQPostType.php:124
+msgid "Select Product For Question"
+msgstr ""
+
+#: App/Defaults.php:109
+msgid "Set the background color for buttons in the FAQ section."
+msgstr ""
+
+#: App/Defaults.php:67
+msgid ""
+"Set the number of answers to display in the \"My Account\" section. The "
+"default is 10."
+msgstr ""
+
+#: App/Defaults.php:60
+msgid ""
+"Set the number of questions to display in the \"My Account\" section. The "
+"default is 10."
+msgstr ""
+
+#: App/Defaults.php:32
+msgid ""
+"Set the number of questions to display per page on the single product FAQ "
+"section. The default is 10."
+msgstr ""
+
+#: App/Defaults.php:116
+msgid "Set the text color for buttons in the FAQ section."
+msgstr ""
+
+#: App/Defaults.php:23
+msgid "Single Product Tab Title"
+msgstr ""
+
+#: view/frontend/templates/product-faqs-and-questions.php:6
+msgid "Sort by"
+msgstr ""
+
+#: view/frontend/templates/display-user-questions.php:11
+#: view/frontend/templates/display-user-answers.php:13
+msgid "Status"
+msgstr ""
+
+#: App/Defaults.php:37
+msgid "Status of Question Publish or Pending. Default is Publish"
+msgstr ""
+
+#: view/frontend/templates/question-form.php:10
+msgid "Success!"
+msgstr ""
+
+#: App/Defaults.php:78
+msgid "Tab Title on Account Page"
+msgstr ""
+
+#: App/Defaults.php:22
+msgid "Tab Title on Product Page"
+msgstr ""
+
+#: App/Defaults.php:93
+msgid ""
+"Text for button under product price for adding new question. Default Have A "
+"Question"
+msgstr ""
+
+#: App/Defaults.php:95
+msgid ""
+"This is the text that will appear on the button for adding a new question "
+"under the product price."
+msgstr ""
+
+#: App/Defaults.php:81
+msgid ""
+"This is the title that will appear on the FAQ tab in the \"My Account\" "
+"section."
+msgstr ""
+
+#: App/Defaults.php:25
+msgid ""
+"This is the title that will appear on the FAQ tab on the single product page."
+msgstr ""
+
+#: view/frontend/templates/product-faqs-and-questions.php:83
+msgid "This Product have no Question..!"
+msgstr ""
+
+#: App/Defaults.php:30
+msgid "Total Question display on Single page. Default 10"
+msgstr ""
+
+#: App/Defaults.php:29
+msgid "Total Question Per Page"
+msgstr ""
+
+#: view/frontend/templates/display-user-questions.php:27
+msgid "View"
+msgstr ""
+
+#: view/frontend/templates/display-user-questions.php:12
+msgid "View Answers"
+msgstr ""
+
+#: Core/Resource.php:224 App/PostTypes/FAQPostType.php:93
+msgid "View Product Faq"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"WooCommerce FAQs plugin enables your customers to ask product related "
+"questions exactly from product pages. This plugin creates an FAQ   tab under "
+"each product page as well as a separate faqs page for store questions."
+msgstr ""
