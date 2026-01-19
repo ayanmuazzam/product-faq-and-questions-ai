@@ -3,17 +3,17 @@
  * Plugin Name: Product FAQs and Questions
  * Description:WooCommerce FAQs plugin enables your customers to ask product related questions exactly from product pages. This plugin creates an FAQ   tab under each product page as well as a separate faqs page for store questions.
  * Author: Extendons
- * Version: 1.0.4
- * TextDomain: product-faqs-and-questionss-and-questions
+ * Version: 1.0.3
+ * TextDomain: product-faqs-and-questions
  * Domain Path: /languages
  * Requires Plugins: woocommerce
  * License: GPL-2.0+
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
  * WC requires at least: 4.0.0
- * WC tested up to: 10.*.*
+ * WC tested up to: 9.*.*
  * Requires PHP: 7.4.0
  * Requires at least: 5.0
- * Tested up to: 6.8.*
+ * Tested up to: 6.*.*
 */
 
 namespace EXT_PFAQ;
@@ -61,6 +61,9 @@ if (!defined('EXT_PFAQ_LANG_DIR')) {
 if (!defined('EXT_PFAQ_TEXT_DOMAIN')) {
 	define('EXT_PFAQ_TEXT_DOMAIN', 'product-faqs-and-questions'); // Plugin text domain
 }
+if (!defined('EXT_PFAQ_DEBUG_MODE')) {
+	define('EXT_PFAQ_DEBUG_MODE', false); // Debug mode flag
+}
 
 /**
 * Plugin Activation Handler
@@ -83,7 +86,7 @@ function ext_product_faq_activate() {
 
 // Register WordPress hooks for plugin lifecycle management
 register_activation_hook(__FILE__, 'EXT_PFAQ\\ext_product_faq_activate');
-// register_deactivation_hook(__FILE__, 'ext_product_faq_deactivate');
+// register_deactivation_hook(__FILE__, 'EXT_PFAQ\\ext_product_faq_deactivate');
 
 /**
 * Plugin Deactivation Handler
@@ -97,6 +100,7 @@ register_activation_hook(__FILE__, 'EXT_PFAQ\\ext_product_faq_activate');
 */
 function ext_product_faq_deactivate() {
 	// Clear any scheduled hooks
+	App\Plugin::onDeactivate();
 }
 add_filter( 'plugin_action_links_' . plugin_basename(__FILE__), 'EXT_PFAQ\\ext_pfaq_settings_link' );
 

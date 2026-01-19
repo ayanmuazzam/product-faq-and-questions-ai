@@ -461,4 +461,28 @@ class Settings {
 
 		return $validSettings;
 	}
+
+	public static function getAutoGenerateFaqs() {
+		$settings = get_option(self::EXT_PRODUCT_FAQ_SETTINGS);
+
+		// Check if settings are not present or empty
+		if (!$settings || empty($settings['auto_generate_faqs'])) {
+			return array();
+		}
+
+		$autoGenerateFaqsSettings = $settings['auto_generate_faqs'];
+		$validSettings = array();
+
+		// Iterate through each setting and filter out empty, null, and undefined values
+		foreach ($autoGenerateFaqsSettings as $key => $setting) {
+			$value = $setting['value'] ?? null;
+
+			// Use empty() to filter out invalid values
+			if (!empty($value)) {
+				$validSettings[$key] = $value;
+			}
+		}
+
+		return $validSettings;
+	}
 }

@@ -8,6 +8,8 @@ use EXT_PFAQ\App\PostTypes\FAQPostType;
 use EXT_PFAQ\App\Backend\SettingsTab;
 use EXT_PFAQ\App\Controllers\FrontendController;
 use EXT_PFAQ\App\Controllers\FaqController;
+use EXT_PFAQ\App\AutoGenerate;
+use EXT_PFAQ\App\Cron\CronManager;
 
 
 /**
@@ -82,6 +84,8 @@ class Plugin extends \EXT_PFAQ\Core\BasePlugin {
 	 * @return void
 	 */
 	public function onInit() {
+		// Initialize Cron Manager
+		CronManager::getInstance();
 
 		// Register custom post type for carts
 		FAQPostType::registerPostType();
@@ -142,6 +146,16 @@ class Plugin extends \EXT_PFAQ\Core\BasePlugin {
 		$ajaxRouter->registerRoute('ext_current_user_comments', FaqController::class, 'getCurrentUserComments');
 		$ajaxRouter->registerRoute('ext_like_dislike_faq', FaqController::class, 'likeDislikeFaq');
 		$ajaxRouter->registerRoute('ext_pfaq_ajax_based_products', FaqController::class, 'getAjaxBasedProducts');
+		$ajaxRouter->registerRoute('ext_pfaq_ajax_based_categories', FaqController::class, 'getAjaxBasedCategories');
+
+		
+
+		// Register admin AJAX routes for auto-generation
+		$ajaxRouter->registerAdminRoute('ext_validate_openai_connection', Controllers\AutoGenerateController::class, 'validateConnection');
+		$ajaxRouter->registerAdminRoute('ext_generate_faqs', Controllers\AutoGenerateController::class, 'generateFaqs');
+		$ajaxRouter->registerAdminRoute('ext_get_generation_status', Controllers\AutoGenerateController::class, 'getGenerationStatus');
+		$ajaxRouter->registerAdminRoute('ext_cancel_generation_job', Controllers\AutoGenerateController::class, 'cancelGenerationJob');
+		$ajaxRouter->registerAdminRoute('ext_get_available_models', Controllers\AutoGenerateController::class, 'getAvailableModels');
 
 		$ajaxRouter->init();
 	}

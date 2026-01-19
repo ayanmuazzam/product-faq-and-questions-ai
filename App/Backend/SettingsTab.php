@@ -412,8 +412,8 @@ class SettingsTab {
 		add_action('woocommerce_settings_tabs_extfaq_product_question', array( $this, 'settings_tab' ));
 		add_action('woocommerce_settings_save_extfaq_product_question', array( $this, 'save_settings' ));
 	}
-	public function load_plugin_textdomain() {
 	
+	public function load_plugin_textdomain() {
 		load_plugin_textdomain('product-faqs-and-questions', false, EXT_PFAQ_LANG_DIR);
 		$this->settingsRenderer = new SettingsRenderer();
 		$this->plugin_settings  = Settings::getSettings();
@@ -474,7 +474,7 @@ class SettingsTab {
 		if ($current_section) {
 			$allowed_html = array(
 				'table'   => array( 'class' => array() ),
-				'tr'      => array(),
+				'tr'      => array( 'class' => array(), 'valign' => array() , 'id' => array() ),
 				'th'      => array( 'scope' => array() ),
 				'td'      => array(),
 				'label'   => array( 'for' => array() ),
@@ -486,7 +486,7 @@ class SettingsTab {
 					'class'   => array(),
 					'id'      => array(),
 				),
-				'select'  => array( 'name' => array(), 'id' => array(), 'class' => array() ),
+				'select'  => array( 'name' => array(), 'id' => array(), 'class' => array(), 'multiple' => array() ),
 				'option'  => array( 'value' => array(), 'selected' => array() ),
 				'textarea' => array( 'name' => array(), 'id' => array(), 'class' => array() ),
 				'span'    => array( 'class' => array(), 'data-tip' => array() ),
@@ -680,11 +680,10 @@ class SettingsTab {
 				),
 			),
 		);
-
-
-		foreach ( $section_settings as $key => $value ) {
-			if ( is_array( $value ) ) {
-				$section_settings[$key] = $this->changeIntoValueKey( $value );
+		
+		foreach ($section_settings as $key => $value) {
+			if (is_array($value)) {
+				$section_settings[$key] = array( 'value' => $this->changeIntoValueKey($value) );
 			} else {
 				$section_settings[$key] = array( 'value' => $value );
 			}

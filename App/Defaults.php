@@ -13,6 +13,68 @@ namespace EXT_PFAQ\App;
  * @subpackage App
  */
  
+/**
+ * Get available OpenAI models for the dropdown
+ * This function will try to fetch live models from OpenAI API if API key is available,
+ * otherwise it returns a default set of models
+ */
+function getAvailableModels() {
+	// Default models that are commonly available
+	$defaultModels = array(
+		'' => '-- Select Model --',
+		'gpt-3.5-turbo' => 'GPT-3.5 Turbo',
+		'gpt-4' => 'GPT-4',
+		'gpt-4-turbo' => 'GPT-4 Turbo',
+		'gpt-4o-mini' => 'GPT-4o Mini',
+		'gpt-4o' => 'GPT-4o (Latest)',
+	);
+
+	$models = get_option( 'ext_pfaq_available_models', array() );
+
+	if ( ! empty( $models ) ) {
+		$formattedModels = array();
+		foreach ( $models as $model ) {
+			$modelId = $model['id'] ?? '';
+			$modelName = formatModelName( $modelId );
+			$formattedModels[ $modelId ] = $modelName;
+		}
+		return $formattedModels;
+	}
+	
+	// Return default models as fallback
+	return $defaultModels;
+}
+
+/**
+ * Format model name for display
+ */
+function formatModelName( $modelId ) {
+	$modelNames = array(
+		'gpt-4o' => 'GPT-4o (Latest)',
+		'gpt-4o-mini' => 'GPT-4o Mini',
+		'gpt-4-turbo' => 'GPT-4 Turbo',
+		'gpt-4' => 'GPT-4',
+		'gpt-3.5-turbo' => 'GPT-3.5 Turbo',
+		'gpt-3.5-turbo-16k' => 'GPT-3.5 Turbo 16K',
+	);
+
+	// Check for exact matches first
+	if ( isset( $modelNames[ $modelId ] ) ) {
+		return $modelNames[ $modelId ];
+	}
+
+	// Handle versioned models (e.g., gpt-4-0613)
+	foreach ( $modelNames as $baseModel => $displayName ) {
+		if ( strpos( $modelId, $baseModel ) === 0 ) {
+			$version = str_replace( $baseModel . '-', '', $modelId );
+			return $displayName . ' (' . strtoupper( $version ) . ')';
+		}
+	}
+
+	// Fallback: convert dashes to spaces and capitalize
+	return ucwords( str_replace( '-', ' ', $modelId ) );
+}
+
 function getDefaults() {
 	
  
@@ -185,6 +247,109 @@ function getDefaults() {
 				'tooltip' => __('Enter your Google reCAPTCHA secret key here. This key is used for communication between your site and Google reCAPTCHA.', 'product-faqs-and-questions'),
 			),
 		),
+		'auto_generate_faqs' => array(
+			'enable_auto_generate_faqs' => array(
+				'value' => false,
+				'label' => __('Enable Auto Generate FAQs', 'product-faqs-and-questions'),
+				'description' => __('If enabled, FAQs will be automatically generated based on product data.', 'product-faqs-and-questions'),
+				'type' => 'checkbox',
+				'tooltip' => __('If enabled, the system will automatically generate FAQs for products based on their descriptions and attributes.', 'product-faqs-and-questions'),
+			),
+			'open_ai_api_key' => array(
+				'value' => '',
+				'label' => __('OpenAI API Key', 'product-faqs-and-questions'),
+				'description' => __('Enter your OpenAI API key to enable FAQ generation.', 'product-faqs-and-questions'),
+				'type' => 'text',
+				'tooltip' => __('You can obtain an API key from the OpenAI platform. This key is required to access the AI services for generating FAQs.', 'product-faqs-and-questions'),
+			),
+			'generation_models' => array(
+				'value' => '',
+				'label' => __('Generation Models', 'product-faqs-and-questions'),
+				'description' => __('Select the AI model to use for FAQ generation.', 'product-faqs-and-questions'),
+				'type' => 'select',
+				'options' => getAvailableModels(),
+				'tooltip' => __('Choose the AI model that will be used to generate FAQs. Different models may produce varying quality and styles of responses. The list shows models available with your API key.', 'product-faqs-and-questions'),
+			),
+			'validate_connection' => array(
+				'value' => false,
+				'label' => __('Validate Connection', 'product-faqs-and-questions'),
+				'description' => __('Test the connection to the OpenAI API using the provided API key.', 'product-faqs-and-questions'),
+				'classes' => 'ext-pfaq-validate-connection-button',
+				'type' => 'button',
+				'tooltip' => __('Click this button to validate the connection to the OpenAI API. This will ensure that your API key is correct and that the service is reachable.', 'product-faqs-and-questions'),
+			),
+			'per_questions_against_product' => array(
+				'value' => '10',
+				'label' => __('Number of Questions per Product', 'product-faqs-and-questions'),
+				'description' => __('Set the number of FAQs to generate for each product.', 'product-faqs-and-questions'),
+				'type' => 'text',
+				'tooltip' => __('Specify how many FAQs should be generated for each product. The default is 10 questions per product.', 'product-faqs-and-questions'),
+			),
+			'product_categories_scope' => array(
+				'value' => 'all_products',
+				'label' => __('Product / Categories Scope', 'product-faqs-and-questions'),
+				'description' => __('Select the scope of products for FAQ generation.', 'product-faqs-and-questions'),
+				'type' => 'select',
+				'options' => array(
+					'all_products' => __('All Products', 'product-faqs-and-questions'),
+					'specific_categories' => __('Specific Categories', 'product-faqs-and-questions'),
+					'specific_products' => __('Specific Products', 'product-faqs-and-questions'),
+				),
+				'tooltip' => __('Choose whether to generate FAQs for all products or only for products in specific categories.', 'product-faqs-and-questions'),
+			),
+			'include_exclude_products' => array(
+				'value' => 'apply_to',
+				'options' => array(
+					'apply_to' => __('Include', 'bar-and-qr-codes'),
+					'exclude_from' => __('Exclude', 'bar-and-qr-codes'),
+				),
+				'label' => __('Include / Exclude ', 'product-faqs-and-questions'),
+				'description' => __('Decide whether to apply quick buy to the selected products or exclude them.', 'product-faqs-and-questions'),
+				'type' => 'radio',
+				'tooltip' => __('Choose to include or exclude specific products and categories.', 'product-faqs-and-questions'),
+			),
+			'product_restriction' => array(
+				'value' => array(),
+				'ajaxbased' => true, 
+				'data_type' => 'products', // or 'orders' // or 'products' // or 'categories'
+				'action' => 'ext_pfaq_ajax_based_products',
+				'placeholder' => 'Empty will not restrict any product',
+				'label' => __('Select Products', 'product-faqs-and-questions'),
+				'description' => __('Select specific products for FAQ generation.', 'product-faqs-and-questions'),
+				'type' => 'multi-select',
+				'tooltip' => __('Choose products to include or exclude from FAQ generation.', 'product-faqs-and-questions'),
+			),
+			'category_restriction' => array(
+				'value' => array(),
+				'ajaxbased' => true, 
+				'data_type' => 'categories', // or 'orders' // or 'products' // or 'categories'
+				'action' => 'ext_pfaq_ajax_based_categories',
+				'placeholder' => 'Empty will not restrict any category',
+				'label' => __('Select Categories', 'product-faqs-and-questions'),
+				'description' => __('Select specific categories for FAQ generation.', 'product-faqs-and-questions'),
+				'type' => 'multi-select',
+				'tooltip' => __('Choose categories to include or exclude from FAQ generation.', 'product-faqs-and-questions'),
+			),
+			'generate_faqs_cancel_generation' => array(
+				'value' => false,
+				'label' => __('Generate FAQs - Cancel Generation', 'product-faqs-and-questions'),
+				'description' => __('Click the button to cancel ongoing FAQ generation and generate FAQs.', 'product-faqs-and-questions'),
+				'type' => 'button_group',
+				'buttons' => array(
+					array(
+						'label'       => __('Generate FAQs Now', 'product-faqs-and-questions'),
+						'classes'     => 'button button-primary ext-pfaq-generate-faqs-button',
+						'disabled'    => false,
+					),
+					array(
+						'label'       => __('Cancel Generation', 'product-faqs-and-questions'),
+						'classes'     => 'button button-secondary ext-pfaq-cancel-generation-button',
+						'disabled'    => false,
+					),
+				),
+				'tooltip' => __('Click "Generate FAQs Now" to start generating FAQs for your products. If you need to stop the process, click "Cancel Generation".', 'product-faqs-and-questions'),
+			),
+		)
 	);
 	// $logger = \wc_get_logger();
 	// $logger->info('Loading default settings', array('source' => 'xyz'));

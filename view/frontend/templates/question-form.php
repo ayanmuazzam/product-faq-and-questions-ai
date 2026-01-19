@@ -25,7 +25,7 @@
 			value="<?php echo esc_attr($data['username']); ?>">
 		<input type="text" id="ext-pfaq-useremail" name="ext-pfaq-useremail" placeholder="<?php esc_html_e('Your Email', 'product-faqs-and-questions'); ?>"
 			class="ext-pfaq-input-styles form-validation" value="<?php echo esc_attr($data['email']); ?>">
-		<textarea rows="4" id="ext-pfaq-yourquestion" name="ext-pfaq-yourquestion"
+		<textarea rows="4" id="ext-pfaq-yourquestion" name="ext-pfaq-yourquestion" placeholder="<?php esc_html_e('Your Question', 'product-faqs-and-questions'); ?>"
 			class="ext-pfaq-input-styles form-validation"></textarea>
 		<p>
 			<label

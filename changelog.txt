@@ -1,7 +1,4 @@
-*** Extendons: Product FAQs and Questions ***
-
-2025-11-25 - version 1.0.4
-* Compatibility updated for latest versions of WooCommerce and WordPress.
+** Extendons: Product FAQs and Questions **
 
 2025-06-02 - version 1.0.3
 * Added functionality to allow guest users to ask questions related to products/items.

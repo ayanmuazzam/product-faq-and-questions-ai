@@ -2,117 +2,149 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Product FAQs and Questions\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-27 06:25+0000\n"
-"PO-Revision-Date: 2025-02-27 06:26+0000\n"
+"POT-Creation-Date: 2025-06-10 07:11+0000\n"
+"PO-Revision-Date: 2025-06-10 07:32+0000\n"
 "Last-Translator: \n"
-"Language-Team: French (France)\n"
+"Language-Team: Français\n"
 "Language: fr_FR\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.6.7; wp-6.7.2\n"
+"X-Loco-Version: 2.6.14; wp-6.8.1\n"
 "X-Domain: product-faqs-and-questions"
 
-#: view/frontend/templates/product-faqs-and-questions.php:66
+#: App/Controllers/FaqController.php:194
+#, php-format
+msgid "A %s question has been submitted for the product %s."
+msgstr "Une question %s a été soumise pour le produit %s."
+
+#: App/Defaults.php:159
+msgid "Add Admin Emails"
+msgstr "Ajouter des e-mails d'administrateur"
+
+#: App/Defaults.php:160
+msgid "Add Admin Emails to get notification about Question"
+msgstr ""
+"Ajoutez des e-mails d'administrateur pour recevoir une notification sur la "
+"question"
+
+#: view/frontend/templates/product-faqs-and-questions.php:67
 msgid "ADD ANSWER"
 msgstr "AJOUTER UNE RÉPONSE"
 
-#: Core/Resource.php:219 App/PostTypes/FAQPostType.php:88
+#: Core/Resource.php:219 App/PostTypes/FAQPostType.php:196
 msgctxt "add new on admin bar"
 msgid "Product Faq"
 msgstr "FAQ sur les produits"
 
-#: Core/Resource.php:220 Core/Resource.php:221 App/PostTypes/FAQPostType.php:89
-#: App/PostTypes/FAQPostType.php:90
+#: Core/Resource.php:220 Core/Resource.php:221
+#: App/PostTypes/FAQPostType.php:197 App/PostTypes/FAQPostType.php:198
 msgid "Add New Product Faq"
 msgstr "FAQ sur l'ajout d'un nouveau produit"
 
-#: view/frontend/templates/question-form.php:36
+#: view/frontend/templates/question-form.php:43
 msgid "ADD QUESTION"
 msgstr "AJOUTER UNE QUESTION"
 
-#: Core/Resource.php:218 App/PostTypes/FAQPostType.php:87
+#: Core/Resource.php:218 App/PostTypes/FAQPostType.php:195
 msgctxt "admin menu"
 msgid "Product Faqs"
 msgstr "FAQ sur les produits"
 
-#: Core/Resource.php:225 App/PostTypes/FAQPostType.php:94
+#: Core/Resource.php:225 App/PostTypes/FAQPostType.php:202
 msgid "All Product Faqs"
 msgstr "Toutes les FAQ sur les produits"
 
 #: view/frontend/templates/display-user-answers.php:5
-msgid "All Your Answers Listed Below"
-msgstr "Toutes vos réponses sont répertoriées ci-dessous"
+msgid "All Your Comments/Answers Against Products Are Listed Below"
+msgstr ""
+"Tous vos commentaires/réponses contre les produits sont répertoriés ci-"
+"dessous"
 
 #: view/frontend/templates/display-user-questions.php:3
-msgid "All Your Questions Listed Below"
+msgid "All Your Questions Are Listed Below"
 msgstr "Toutes vos questions sont répertoriées ci-dessous"
 
-#: App/Defaults.php:86
+#: App/Defaults.php:88
 msgid "Allow comments"
 msgstr "Autoriser les commentaires"
+
+#: App/Defaults.php:122
+msgid "Allow Guest Question"
+msgstr "Autoriser les questions des invités"
+
+#: view/frontend/templates/display-user-comments-modal.php:13
+msgid "Answer by Admin"
+msgstr "Réponse de l'administrateur"
+
+#: App/Defaults.php:138
+msgid "Answer Email Subject"
+msgstr "Objet de l'e-mail de réponse"
 
 #: view/frontend/templates/display-user-questions.php:10
 msgid "Answers"
 msgstr "Réponses"
 
-#: view/frontend/templates/question-form.php:5
+#: view/frontend/templates/question-form.php:6
 msgid "ASK A Question"
 msgstr "POSER UNE QUESTION"
 
-#: App/Defaults.php:92
+#: App/Defaults.php:94
 msgid "Button Text"
 msgstr "Texte du bouton"
 
-#: App/Defaults.php:106 App/Defaults.php:107
+#: App/Defaults.php:108 App/Defaults.php:109
 msgid "Buttons Color"
 msgstr "Couleur des boutons"
 
-#: App/Defaults.php:113 App/Defaults.php:114
+#: App/Defaults.php:115 App/Defaults.php:116
 msgid "Buttons Text Color"
 msgstr "Couleur du texte des boutons"
 
-#: view/frontend/templates/product-faqs-and-questions.php:47
+#: view/frontend/templates/product-faqs-and-questions.php:48
 msgid "By:"
 msgstr "Par:"
 
-#: App/Defaults.php:129
-msgid "Client Email Subject"
-msgstr "Objet de l'e-mail du client"
-
-#: view/frontend/templates/product-faqs-and-questions.php:56
+#: view/frontend/templates/product-faqs-and-questions.php:57
 msgid "Comment by:"
 msgstr "Commentaire de :"
 
-#: App/Defaults.php:85
+#: App/Defaults.php:87
 msgid "Comment Open/Closed"
 msgstr "Commentaire ouvert/fermé"
 
-#: App/Defaults.php:71
+#: view/frontend/templates/display-user-comments-modal.php:20
+#: view/frontend/templates/display-user-answers.php:12
+msgid "Comments"
+msgstr "Commentaires"
+
+#: App/Defaults.php:73
 msgid "Comments Approved/Unapproved"
 msgstr "Commentaires approuvés/non approuvés"
 
-#: App/Defaults.php:72
+#: App/Defaults.php:74
 msgid "Comments Approved/Unapproved Default is Approved"
-msgstr ""
-"Commentaires approuvés/non approuvés La valeur par défaut est approuvée"
+msgstr "Commentaires approuvés/non approuvés La valeur par défaut est Approuvé"
 
-#: App/Defaults.php:137
+#: App/Defaults.php:153
 msgid "Content For Email When a Question is Submitted"
-msgstr ""
-"Contenu à envoyer par courrier électronique lorsqu'une question est soumise"
+msgstr "Contenu à envoyer par e-mail lorsqu'une question est soumise"
 
-#: view/frontend/templates/display-user-comments-modal.php:15
+#: view/frontend/templates/display-user-comments-modal.php:17
+msgid "Currently This Question has no Answer"
+msgstr "Actuellement, cette question n'a pas de réponse"
+
+#: view/frontend/templates/display-user-comments-modal.php:29
 msgid "Currently This Question have no Comments"
 msgstr "Actuellement, cette question n'a aucun commentaire"
 
-#: App/PostTypes/FAQPostType.php:141
+#: App/PostTypes/FAQPostType.php:249
 msgid "Customer Email"
 msgstr "Courriel du client"
 
-#: App/PostTypes/FAQPostType.php:133
+#: App/PostTypes/FAQPostType.php:241
 msgid "Customer Name"
 msgstr "Nom du client"
 
@@ -124,41 +156,57 @@ msgstr "Date du plus haut au plus bas"
 msgid "Date Low to High"
 msgstr "Date du plus bas au plus haut"
 
-#: view/frontend/templates/display-user-questions.php:2
 #: view/frontend/templates/display-user-answers.php:3
+#: view/frontend/templates/display-user-questions.php:2
 msgid "Dear "
 msgstr "Cher "
 
-#: Core/Resource.php:223 App/PostTypes/FAQPostType.php:92
+#: Core/Resource.php:223 App/PostTypes/FAQPostType.php:200
 msgid "Edit Product Faq"
 msgstr "Modifier la FAQ sur les produits"
 
-#: App/Defaults.php:136
+#: App/Defaults.php:152
 msgid "Email Content"
 msgstr "Contenu du courrier électronique"
 
-#: App/Defaults.php:146
+#: App/Defaults.php:169
 msgid "Enable Google Captcha for Question Submission"
 msgstr "Activer Google Captcha pour la soumission de questions"
 
-#: App/Defaults.php:139
+#: App/Defaults.php:162
+msgid ""
+"Enter additional admin email addresses separated by commas to receive "
+"notifications about new questions."
+msgstr ""
+"Saisissez des adresses e-mail d'administrateur supplémentaires séparées par "
+"des virgules pour recevoir des notifications sur les nouvelles questions."
+
+#: App/Defaults.php:155
 msgid ""
 "Enter the content of the email notification sent to clients. You can use "
 "placeholders like {question} to dynamically insert the question text."
 msgstr ""
 "Saisissez le contenu de la notification par e-mail envoyée aux clients. Vous "
-"pouvez utiliser des espaces réservés tels que {question} pour insérer "
+"pouvez utiliser des espaces réservés comme {question} pour insérer "
 "dynamiquement le texte de la question."
 
-#: App/Defaults.php:132
+#: App/Defaults.php:141
 msgid ""
-"Enter the subject line for the email notification sent to clients when a new "
-"question is submitted."
+"Enter the subject line for the email notification sent to the admin when a "
+"new answer is submitted."
 msgstr ""
-"Saisissez la ligne d'objet de la notification par e-mail envoyée aux clients "
+"Saisissez la ligne d'objet de la notification par e-mail envoyée à "
+"l'administrateur lorsqu'une nouvelle réponse est soumise."
+
+#: App/Defaults.php:148
+msgid ""
+"Enter the subject line for the email notification sent to the customer when "
+"a new question is submitted."
+msgstr ""
+"Saisissez la ligne d'objet de la notification par e-mail envoyée au client "
 "lorsqu'une nouvelle question est soumise."
 
-#: App/Defaults.php:162
+#: App/Defaults.php:185
 msgid ""
 "Enter your Google reCAPTCHA secret key here. This key is used for "
 "communication between your site and Google reCAPTCHA."
@@ -166,76 +214,74 @@ msgstr ""
 "Saisissez ici votre clé secrète Google reCAPTCHA. Cette clé est utilisée "
 "pour la communication entre votre site et Google reCAPTCHA."
 
-#: App/Defaults.php:155
+#: App/Defaults.php:178
 msgid ""
 "Enter your Google reCAPTCHA site key here. You can obtain this key from the "
 "Google reCAPTCHA admin console."
 msgstr ""
-"Saisissez ici votre clé de site Google reCAPTCHA. Vous pouvez obtenir cette "
-"clé depuis la console d'administration Google reCAPTCHA."
+"Saisissez ici votre clé de site Google reCAPTCHA. Vous pouvez l'obtenir "
+"depuis la console d'administration Google reCAPTCHA."
 
 #. Author of the plugin
 msgid "Extendons"
-msgstr "Extensions"
+msgstr "Extendons"
 
-#: App/Defaults.php:123
-msgid "For Client Notificaiton about Question. Default is Disabled"
-msgstr ""
-"Pour la notification du client concernant une question. La valeur par défaut "
-"est désactivée"
+#: App/Defaults.php:132
+msgid "For Customer Notificaiton about Question. Default is Disabled"
+msgstr "Pour informer le client de ses questions. Désactivé par défaut."
 
-#: App/Defaults.php:43
+#: App/Defaults.php:45
 msgid "Frontend Question Open"
 msgstr "Question ouverte sur le frontend"
 
-#: App/Defaults.php:145
+#: App/Defaults.php:168
 msgid "Google Captcha"
 msgstr "Google Captcha"
 
-#: App/Defaults.php:159 App/Defaults.php:160
+#: App/Defaults.php:182 App/Defaults.php:183
 msgid "Google Captcha Secret Key"
 msgstr "Clé secrète Google Captcha"
 
-#: App/Defaults.php:152 App/Defaults.php:153
+#: App/Defaults.php:175 App/Defaults.php:176
 msgid "Google Captcha Site Key"
 msgstr "Clé de site Google Captcha"
 
-#: App/Defaults.php:99
+#: App/Defaults.php:101
 msgid "Have A Question"
 msgstr "Vous avez une question"
 
-#: App/Defaults.php:65
+#: App/Defaults.php:67
 msgid ""
 "How many Answers you want to display in My Account. Default listing is 10"
 msgstr ""
-"Combien de réponses souhaitez-vous afficher dans Mon compte ? La liste par "
-"défaut est de 10"
+"Nombre de réponses à afficher dans « Mon compte ». La valeur par défaut est "
+"10."
 
-#: App/Defaults.php:58
+#: App/Defaults.php:60
 msgid ""
 "How many Questions you want to display in My Account. Default listing is 10"
 msgstr ""
-"Combien de questions souhaitez-vous afficher dans Mon compte ? La liste par "
-"défaut est de 10"
+"Nombre de questions à afficher dans « Mon compte ». La valeur par défaut est "
+"10."
 
-#: App/Defaults.php:125
-msgid ""
-"If enabled, clients will receive an email notification when a new question "
-"is submitted."
-msgstr ""
-"Si cette option est activée, les clients recevront une notification par e-"
-"mail lorsqu'une nouvelle question est soumise."
-
-#: App/Defaults.php:74
+#: App/Defaults.php:76
 msgid ""
 "If enabled, comments on FAQ questions will require admin approval before "
 "being published. Default is auto-approved."
 msgstr ""
 "Si cette option est activée, les commentaires sur les questions de la FAQ "
-"nécessiteront l'approbation de l'administrateur avant d'être publiés. La "
-"valeur par défaut est l'approbation automatique."
+"nécessiteront l'approbation de l'administrateur avant d'être publiés. Par "
+"défaut, l'approbation est automatique."
 
-#: App/Defaults.php:148
+#: App/Defaults.php:134
+msgid ""
+"If enabled, customers will receive an email notification when a new question "
+"is submitted."
+msgstr ""
+"Si cette option est activée, les clients recevront une notification par e-"
+"mail lorsqu'une nouvelle question est soumise."
+
+#: App/Defaults.php:171
 msgid ""
 "If enabled, Google reCAPTCHA will be added to the question submission form "
 "to prevent spam."
@@ -243,7 +289,24 @@ msgstr ""
 "Si cette option est activée, Google reCAPTCHA sera ajouté au formulaire de "
 "soumission de questions pour éviter le spam."
 
-#: App/Defaults.php:39
+#: App/Defaults.php:123
+msgid "If enabled, guests will be able to submit questions without logging in."
+msgstr ""
+"Si cette option est activée, les invités pourront soumettre des questions "
+"sans se connecter."
+
+#: App/Defaults.php:125
+msgid ""
+"If enabled, guests will be able to submit questions without logging in. If "
+"disabled, only logged-in users can submit   questions. In order to show the "
+"question form, you must also enable the \"Frontend Question Open\" setting."
+msgstr ""
+"Si cette option est activée, les invités pourront poser des questions sans "
+"se connecter. Si elle est désactivée, seuls les utilisateurs connectés "
+"pourront poser des questions. Pour afficher le formulaire de questions, vous "
+"devez également activer le paramètre « Question ouverte en amont »."
+
+#: App/Defaults.php:41
 msgid ""
 "If enabled, new questions will be set to \"Pending\" status and will require "
 "admin approval before being published."
@@ -252,23 +315,23 @@ msgstr ""
 "statut « En attente » et nécessiteront l'approbation de l'administrateur "
 "avant d'être publiées."
 
-#: App/Defaults.php:100
+#: App/Defaults.php:102
 msgid ""
 "If enabled, the \"Have A Question\" button will be displayed under the "
 "product price."
 msgstr ""
-"Si cette option est activée, le bouton « Vous avez une question » sera "
-"affiché sous le prix du produit."
+"Si cette option est activée, le bouton « Avoir une question » sera affiché "
+"sous le prix du produit."
 
-#: App/Defaults.php:102
+#: App/Defaults.php:104
 msgid ""
 "If enabled, the \"Have A Question\" button will be displayed under the "
 "product price. If disabled, it will be hidden."
 msgstr ""
-"Si cette option est activée, le bouton « Vous avez une question » s'affiche "
-"sous le prix du produit. Si elle est désactivée, elle est masquée."
+"Si cette option est activée, le bouton « Vous avez une question » sera "
+"affiché sous le prix du produit. Si elle est désactivée, elle sera masquée."
 
-#: App/Defaults.php:88
+#: App/Defaults.php:90
 msgid ""
 "If enabled, users will be able to comment on FAQ questions. If disabled, "
 "comments will be closed."
@@ -276,20 +339,20 @@ msgstr ""
 "Si cette option est activée, les utilisateurs pourront commenter les "
 "questions de la FAQ. Si elle est désactivée, les commentaires seront fermés."
 
-#: App/Defaults.php:51 App/Defaults.php:53
+#: App/Defaults.php:53 App/Defaults.php:55
 msgid ""
 "If enabled, users will be able to like or dislike questions and answers."
 msgstr ""
 "Si cette option est activée, les utilisateurs pourront aimer ou ne pas aimer "
 "les questions et les réponses."
 
-#: App/Defaults.php:44
+#: App/Defaults.php:46
 msgid "If enabled, users will be able to submit questions from the frontend."
 msgstr ""
 "Si cette option est activée, les utilisateurs pourront soumettre des "
 "questions depuis le frontend."
 
-#: App/Defaults.php:46
+#: App/Defaults.php:48
 msgid ""
 "If enabled, users will be able to submit questions from the frontend. If "
 "disabled, the question submission form will be hidden."
@@ -298,78 +361,78 @@ msgstr ""
 "questions depuis le frontend. Si elle est désactivée, le formulaire de "
 "soumission de questions sera masqué."
 
-#: App/Defaults.php:50
+#: App/Defaults.php:52
 msgid "Likes/Dislikes"
 msgstr "J'aime/Je n'aime pas"
 
-#: view/frontend/templates/product-faqs-and-questions.php:71
+#: view/frontend/templates/product-faqs-and-questions.php:72
 msgid "Login to add your answer"
 msgstr "Connectez-vous pour ajouter votre réponse"
+
+#: view/frontend/templates/question-form.php:10
+msgid "Login to Ask a Question"
+msgstr "Connectez-vous pour poser une question"
 
 #: view/frontend/templates/product-faqs-and-questions.php:8
 msgid "Most Recent"
 msgstr "Le plus récent"
 
-#: App/Defaults.php:64
+#: App/Defaults.php:66
 msgid "My Account Answer Section Setting"
 msgstr "Paramètre de la section Réponse de mon compte"
 
-#: App/Defaults.php:57
+#: App/Defaults.php:59
 msgid "My Account Question Section Setting"
-msgstr "Paramètre de la section de questions de mon compte"
+msgstr "Paramètre de la section des questions de mon compte"
 
-#: App/Defaults.php:79
+#: App/Defaults.php:81
 msgid "My Account Tab Title"
 msgstr "Titre de l'onglet Mon compte"
-
-#: view/frontend/templates/display-user-answers.php:12
-msgid "My Answers"
-msgstr "Mes réponses"
 
 #: view/frontend/templates/display-user-questions.php:9
 msgid "My Questions"
 msgstr "Mes questions"
 
-#: Core/Resource.php:222 App/PostTypes/FAQPostType.php:91
+#: Core/Resource.php:222 App/PostTypes/FAQPostType.php:199
 msgid "New Product Faq"
 msgstr "FAQ sur les nouveaux produits"
 
-#: Core/Resource.php:229 App/PostTypes/FAQPostType.php:98
+#: Core/Resource.php:229 App/PostTypes/FAQPostType.php:206
 msgid "No Product Faqs found in Trash."
-msgstr "Aucune FAQ sur les produits n'a été trouvée dans la corbeille."
+msgstr "Aucune FAQ produit trouvée dans la corbeille."
 
-#: Core/Resource.php:228 App/PostTypes/FAQPostType.php:97
+#: Core/Resource.php:228 App/PostTypes/FAQPostType.php:205
 msgid "No Product Faqs found."
 msgstr "Aucune FAQ sur les produits trouvée."
 
-#: App/Defaults.php:130
-msgid "Notification Email Subject"
-msgstr "Objet de l'e-mail de notification"
-
-#: App/Defaults.php:122
-msgid "Notification for Client"
+#: App/Defaults.php:131
+msgid "Notification for Customer"
 msgstr "Notification au client"
 
-#: Core/Resource.php:227 App/PostTypes/FAQPostType.php:96
+#: App/PostTypes/FAQPostType.php:257
+msgid "Notify customer via email"
+msgstr "Informer le client par e-mail"
+
+#: Core/Resource.php:227 App/PostTypes/FAQPostType.php:204
 msgid "Parent Product Faqs:"
 msgstr "FAQ sur les produits parents :"
 
-#: Core/Resource.php:216 App/PostTypes/FAQPostType.php:85
+#: Core/Resource.php:216 App/PostTypes/FAQPostType.php:193
 msgctxt "post type general name"
 msgid "Product Faqs"
 msgstr "FAQ sur les produits"
 
-#: Core/Resource.php:217 App/PostTypes/FAQPostType.php:86
+#: Core/Resource.php:217 App/PostTypes/FAQPostType.php:194
 msgctxt "post type singular name"
 msgid "Product Faq"
 msgstr "FAQ sur les produits"
 
-#: view/frontend/templates/question-form.php:25
+#: view/frontend/templates/question-form.php:32
 msgid "Private Question...?"
 msgstr "Question privée...?"
 
-#: view/frontend/templates/display-user-questions.php:8
 #: view/frontend/templates/display-user-answers.php:10
+#: view/frontend/templates/display-user-questions.php:8
 msgid "Product"
 msgstr "Produit"
 
@@ -377,15 +440,19 @@ msgstr "Produit"
 msgid "Product FAQs and Questions"
 msgstr "FAQ et questions sur les produits"
 
-#: App/Backend/SettingsTab.php:427
+#: App/Backend/SettingsTab.php:432
 msgid "Product Question"
 msgstr "Question sur le produit"
 
-#: App/PostTypes/FAQPostType.php:46
+#: view/frontend/templates/display-user-questions.php:31
+msgid "Products not found"
+msgstr "Produits non trouvés"
+
+#: App/PostTypes/FAQPostType.php:138
 msgid "Publish Date"
 msgstr "Date de publication"
 
-#: App/PostTypes/FAQPostType.php:41
+#: App/PostTypes/FAQPostType.php:133
 #: view/frontend/templates/display-user-answers.php:11
 msgid "Question"
 msgstr "Question"
@@ -394,15 +461,24 @@ msgstr "Question"
 msgid "Question A to Z"
 msgstr "Question A à Z"
 
-#: view/frontend/templates/question-form.php:11
+#: view/frontend/templates/question-form.php:18
 msgid "Question Added Successfully"
 msgstr "Question ajoutée avec succès"
 
-#: App/Defaults.php:36
+#: App/Defaults.php:145
+msgid "Question Email Subject"
+msgstr "Objet de l'e-mail de question"
+
+#: App/Controllers/FaqController.php:192
+#, php-format
+msgid "Question has been submitted for the product %s"
+msgstr "Une question a été soumise pour le produit %s"
+
+#: App/Defaults.php:38
 msgid "Question Publish/Pending"
 msgstr "Question publiée/en attente"
 
-#: App/PostTypes/FAQPostType.php:149
+#: App/PostTypes/FAQPostType.php:265
 msgid "Question Type"
 msgstr "Type de question"
 
@@ -410,89 +486,111 @@ msgstr "Type de question"
 msgid "Question Z to A"
 msgstr "Question Z à A"
 
-#: view/frontend/templates/question-form.php:33
+#: App/Controllers/FaqController.php:199
+#, php-format
+msgid "Question: %s"
+msgstr "Question : %s"
+
+#: view/frontend/templates/question-form.php:40
 msgid "Robot verification failed, please try again."
 msgstr "La vérification du robot a échoué, veuillez réessayer."
 
-#: Core/Resource.php:226 App/PostTypes/FAQPostType.php:95
+#: Core/Resource.php:226 App/PostTypes/FAQPostType.php:203
 msgid "Search Product Faqs"
-msgstr "Rechercher dans la FAQ sur les produits"
+msgstr "Rechercher la FAQ sur les produits"
 
-#: App/PostTypes/FAQPostType.php:124
+#: App/PostTypes/FAQPostType.php:232
 msgid "Select Product For Question"
 msgstr "Sélectionnez le produit pour la question"
 
-#: App/Defaults.php:109
+#: App/Defaults.php:111
 msgid "Set the background color for buttons in the FAQ section."
 msgstr "Définissez la couleur d'arrière-plan des boutons dans la section FAQ."
 
-#: App/Defaults.php:67
+#: App/Defaults.php:69
 msgid ""
 "Set the number of answers to display in the \"My Account\" section. The "
 "default is 10."
 msgstr ""
-"Définissez le nombre de réponses à afficher dans la section « Mon compte ». "
+"Définissez le nombre de réponses à afficher dans la section « Mon compte ». "
 "La valeur par défaut est 10."
 
-#: App/Defaults.php:60
+#: App/Defaults.php:62
 msgid ""
 "Set the number of questions to display in the \"My Account\" section. The "
 "default is 10."
 msgstr ""
-"Définissez le nombre de questions à afficher dans la section « Mon compte ». "
+"Définissez le nombre de questions à afficher dans la section « Mon compte ». "
 "La valeur par défaut est 10."
 
-#: App/Defaults.php:32
+#: App/Defaults.php:34
 msgid ""
 "Set the number of questions to display per page on the single product FAQ "
 "section. The default is 10."
 msgstr ""
 "Définissez le nombre de questions à afficher par page dans la section FAQ "
-"d'un produit unique. La valeur par défaut est 10."
+"d'un produit. La valeur par défaut est 10."
 
-#: App/Defaults.php:116
+#: App/Defaults.php:118
 msgid "Set the text color for buttons in the FAQ section."
 msgstr "Définissez la couleur du texte des boutons dans la section FAQ."
 
-#: App/Defaults.php:23
+#: App/Defaults.php:25
 msgid "Single Product Tab Title"
-msgstr "Titre de l'onglet d'un produit unique"
+msgstr "Titre de l'onglet de produit unique"
 
 #: view/frontend/templates/product-faqs-and-questions.php:6
 msgid "Sort by"
 msgstr "Trier par"
 
-#: view/frontend/templates/display-user-questions.php:11
 #: view/frontend/templates/display-user-answers.php:13
+#: view/frontend/templates/display-user-questions.php:11
 msgid "Status"
 msgstr "Statut"
 
-#: App/Defaults.php:37
+#: App/Defaults.php:39
 msgid "Status of Question Publish or Pending. Default is Publish"
 msgstr ""
-"Statut de la question Publier ou En attente. La valeur par défaut est Publier"
+"Statut de la question : Publié ou En attente. La valeur par défaut est "
+"« Publié »."
 
-#: view/frontend/templates/question-form.php:10
+#: App/Defaults.php:139
+msgid ""
+"Subject of the email sent to the customer when a new answer is submitted by "
+"admin."
+msgstr ""
+"Objet de l'email envoyé au client lorsqu'une nouvelle réponse est soumise "
+"par l'administrateur."
+
+#: App/Defaults.php:146
+msgid ""
+"Subject of the email sent to the customer when a new question is submitted "
+"by customer."
+msgstr ""
+"Objet de l'e-mail envoyé au client lorsqu'une nouvelle question est soumise "
+"par le client."
+
+#: view/frontend/templates/question-form.php:17
 msgid "Success!"
 msgstr "Succès!"
 
-#: App/Defaults.php:78
+#: App/Defaults.php:80
 msgid "Tab Title on Account Page"
 msgstr "Titre de l'onglet sur la page du compte"
 
-#: App/Defaults.php:22
+#: App/Defaults.php:24
 msgid "Tab Title on Product Page"
 msgstr "Titre de l'onglet sur la page produit"
 
-#: App/Defaults.php:93
+#: App/Defaults.php:95
 msgid ""
 "Text for button under product price for adding new question. Default Have A "
 "Question"
 msgstr ""
 "Texte du bouton sous le prix du produit pour ajouter une nouvelle question. "
-"Par défaut, vous avez une question"
+"Par défaut : « Avez-vous une question ? »"
 
-#: App/Defaults.php:95
+#: App/Defaults.php:97
 msgid ""
 "This is the text that will appear on the button for adding a new question "
 "under the product price."
@@ -500,34 +598,34 @@ msgstr ""
 "Il s'agit du texte qui apparaîtra sur le bouton permettant d'ajouter une "
 "nouvelle question sous le prix du produit."
 
-#: App/Defaults.php:81
+#: App/Defaults.php:83
 msgid ""
 "This is the title that will appear on the FAQ tab in the \"My Account\" "
 "section."
 msgstr ""
 "C'est le titre qui apparaîtra dans l'onglet FAQ de la section « Mon compte »."
 
-#: App/Defaults.php:25
+#: App/Defaults.php:27
 msgid ""
 "This is the title that will appear on the FAQ tab on the single product page."
 msgstr ""
 "Il s’agit du titre qui apparaîtra dans l’onglet FAQ de la page produit "
 "unique."
 
-#: view/frontend/templates/product-faqs-and-questions.php:83
+#: view/frontend/templates/product-faqs-and-questions.php:84
 msgid "This Product have no Question..!"
-msgstr "Ce produit n'a aucune question !"
+msgstr "Ce produit n'a aucune question..!"
 
-#: App/Defaults.php:30
+#: App/Defaults.php:32
 msgid "Total Question display on Single page. Default 10"
 msgstr ""
-"Affichage du nombre total de questions sur une seule page. Par défaut 10"
+"Nombre total de questions affiché sur une seule page. Valeur par défaut : 10."
 
-#: App/Defaults.php:29
+#: App/Defaults.php:31
 msgid "Total Question Per Page"
 msgstr "Nombre total de questions par page"
 
-#: view/frontend/templates/display-user-questions.php:27
+#: view/frontend/templates/display-user-questions.php:44
 msgid "View"
 msgstr "Voir"
 
@@ -535,7 +633,7 @@ msgstr "Voir"
 msgid "View Answers"
 msgstr "Voir les réponses"
 
-#: Core/Resource.php:224 App/PostTypes/FAQPostType.php:93
+#: Core/Resource.php:224 App/PostTypes/FAQPostType.php:201
 msgid "View Product Faq"
 msgstr "Voir la FAQ sur les produits"
 
@@ -546,6 +644,18 @@ msgid ""
 "each product page as well as a separate faqs page for store questions."
 msgstr ""
 "Le plugin FAQ WooCommerce permet à vos clients de poser des questions sur "
-"les produits directement à partir des pages produit. Ce plugin crée un "
-"onglet FAQ sous chaque page produit ainsi qu'une page FAQ distincte pour les "
-"questions de la boutique."
+"les produits directement depuis les pages produit. Ce plugin crée un onglet "
+"FAQ sous chaque page produit, ainsi qu'une page dédiée aux questions de la "
+"boutique."
+
+#: view/frontend/templates/question-form.php:26
+msgid "Your Email"
+msgstr "Votre e-mail"
+
+#: view/frontend/templates/question-form.php:24
+msgid "Your Name"
+msgstr "Votre nom"
+
+#: view/frontend/templates/question-form.php:28
+msgid "Your Question"
+msgstr "Votre question"

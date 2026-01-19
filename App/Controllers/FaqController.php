@@ -121,7 +121,6 @@ class FaqController {
 		$productID              = $data['productID'] ?? '';
 		$googleRecaptcha        = $data['googleRecaptcha'] ?? '';
 		$currentUserID          = $this->userModel->getCurrentUserDetails()['current_user_id'] ?? '';
-		$questionPublishPending = $this->generalSettingsModel['question_publish_pending'] ?? 'off';
 		$notificationForClient  = $this->emailSettingsModel['notification_for_client'] ?? 'off';
 		$adminEmails            = $this->emailSettingsModel['add_admin_emails'] ?? '';
 		$captchaEnable          = $this->captchaSettingsModel['google_captcha'] ?? 'off';
@@ -133,8 +132,6 @@ class FaqController {
 		if (empty($customerUserName) || empty($customerEmail) || empty($question) || empty($questionType) || empty($productID) || ( empty($currentUserID) && 'off' === $this->generalSettingsModel['allow_guest_question'] ) ) {
 			wp_send_json_error();
 		}
-
-		$post_status = ( in_array($questionPublishPending, array( 'on', 'true', 1 )) ) ? 'pending' : ( ( 'private' === $questionType ) ? 'pending' : 'publish' );
 
 		if (!empty($googleRecaptcha)) {
 			$googleRecaptchaSecretKey = $this->captchaSettingsModel['google_captcha_secret_key'] ?? '';
@@ -148,7 +145,7 @@ class FaqController {
 			$this->sendEmailToClient($customerEmail);
 		}
 
-		$response = $this->faqModel->saveQuestion($customerUserName, $customerEmail, $question, $questionType, $productID, $currentUserID, $post_status);
+		$response = $this->saveFaqQuestion($customerUserName, $customerEmail, $question, $questionType, $productID, $currentUserID);
 
 		if (is_wp_error($response)) {
 			wp_send_json_error();
@@ -162,6 +159,23 @@ class FaqController {
 			}
 			wp_send_json_success();
 		}
+	}
+
+	/**
+	 * Save FAQ question
+	 * 
+	 * @param string $customerUserName
+	 * @param string $customerEmail
+	 * @param string $question
+	 * @param string $questionType
+	 * @param int $productID
+	 * @param int $currentUserID
+	 * @return int|WP_Error Inserted FAQ ID or WP_Error on failure
+	 */
+	public function saveFaqQuestion($customerUserName, $customerEmail, $question, $questionType = 'public', $productID, $currentUserID) {
+		$questionPublishPending = $this->generalSettingsModel['question_publish_pending'] ?? 'off';
+		$post_status = ( in_array($questionPublishPending, array( 'on', 'true', 1 )) ) ? 'pending' : ( ( 'private' === $questionType ) ? 'pending' : 'publish' );
+		return $this->faqModel->saveQuestion($customerUserName, $customerEmail, $question, $questionType, $productID, $currentUserID, $post_status);
 	}
 
 	/**
@@ -189,9 +203,16 @@ class FaqController {
 	}
 
 	public function sendEmailToAdmin( $adminEmail, $question, $questionType, $productName ) {
-		$subject     = 'Question has been submitted for the product ' . $productName;
-		$email_content    = 'A ' . ( $questionType ?? 'public' ) . ' question has been submitted for the product ' . $productName . '.<br><br>';
-		$email_content .= 'Question: ' . $question . '<br><br>';  
+		$subject = sprintf( __( 'Question has been submitted for the product %s', 'product-faqs-and-questions' ), $productName );
+		$email_content  = sprintf(
+			__( 'A %s question has been submitted for the product %s.', 'product-faqs-and-questions' ),
+			$questionType ?? 'public',
+			$productName
+		);
+		$email_content .= '<br><br>';
+		$email_content .= sprintf( __( 'Question: %s', 'product-faqs-and-questions' ), $question );
+		$email_content .= '<br><br>';
+		
 		$message = View::front('email-template-front', array(
 			'subject' => $subject,
 			'body' => $email_content,
@@ -271,6 +292,24 @@ class FaqController {
 			wp_die();
 		}
 		$this->faqModel->getAjaxBasedProducts( $search_term );
+		// phpcs:enable WordPress.Security.NonceVerification.Recommended
+	}
+
+	/**
+	 * Get AJAX based categories
+	 * 
+	 * @return void
+	 */
+	public function getAjaxBasedCategories() {
+		// phpcs:disable WordPress.Security.NonceVerification.Recommended
+		// Get search term and sanitize input
+		$search_term = isset( $_REQUEST['term'] ) ? sanitize_text_field( wp_unslash( $_REQUEST['term'] ) ) : '';
+
+		if ( empty( $search_term ) ) {
+			echo wp_json_encode( $json );
+			wp_die();
+		}
+		$this->faqModel->getAjaxBasedCategories( $search_term );
 		// phpcs:enable WordPress.Security.NonceVerification.Recommended
 	}
 }
